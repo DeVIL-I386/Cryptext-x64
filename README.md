@@ -9,4 +9,6 @@ Compact native Windows file encryption freeware written in x64 assembly (FASM). 
 
 <img width="440" height="145" alt="Cryptext x64 Fortschrittsfenster ENG" src="https://github.com/user-attachments/assets/76ab2d37-6c3f-4855-a423-f3471e9b1e99" /><br>
 
+<img width="479" height="425" alt="Build 20 Win11 Explorer" src="https://github.com/user-attachments/assets/47776eb3-35a4-437f-a273-d75ad6c8a189" />
+
 <img width="500" height="250" alt="Cryptext_35_Sprachen_Flaggenbanner" src="https://github.com/user-attachments/assets/979ab214-df28-4acf-bfe5-c661fc0da4b2" /><br>
